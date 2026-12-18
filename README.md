@@ -11,3 +11,7 @@ NetBSD 10.2/hpcsh boots on original hardware from a 2 GB CompactFlash card with 
 Wayfarer works on the original machine, not a new BSD distribution. For emulation and ROM tooling, see [HB Odyssey](https://github.com/HoneyBadgerUniverseLLC/HB_Odyssey). Previously named HB NetBSD/SuperH.
 
 Honey Badger Universe LLC.
+
+## Licensing
+
+Independently authored Wayfarer source, scripts and project documentation are MIT. See [NOTICE.md](NOTICE.md).
