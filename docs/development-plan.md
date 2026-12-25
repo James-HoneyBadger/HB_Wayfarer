@@ -19,4 +19,4 @@ The separate 2 GB CF layout has booted on both CE and NetBSD; see [qualification
 Maintain SH-3 Windows CE 2.0 applications, diagnostics, native toolchain and documented physical acceptance here. A MessageBox application and read-only file attribute diagnostic have already run on the physical device; see the CF qualification record. Keep proprietary SDK binaries and ROMs out of Git. Verify the CE ABI and supported APIs before extending applications.
 
 ## 7. Project boundary
-Wayfarer owns physical hardware, storage, drivers, networking, Windows CE and NetBSD native applications, and native toolchains. [HB Odyssey](https://github.com/HoneyBadgerUniverseLLC/HB_Odyssey) owns emulation, host packaging, guest compatibility and ROM tooling. Coordinate physical ROM acquisition with Odyssey; do not duplicate its implementation.
+Wayfarer owns physical hardware, storage, drivers, networking, Windows CE and NetBSD native applications, and native toolchains. [HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey) owns emulation, host packaging, guest compatibility and ROM tooling. Coordinate physical ROM acquisition with Odyssey; do not duplicate its implementation.
