@@ -4,7 +4,7 @@
 - SiliconSystems 512 MB CF: owner reports successful NetBSD 10.2 boot,
   approximately 350 MB root and 32 MB swap.
 - Verbatim 4 GB CF: earlier research media; not qualified for this setup.
-- Separate 2 GB CF migration planned.
+- InnoDisk iCF4000 2 GB CF: boot and shared FAT16 transfer qualified on 2026-12-09; see [the recorded layout](cf-qualification-20261209.md).
 - TRENDnet TE-CF100 10/100 Ethernet, FCC ID MQ4CFE100: detected on
   pcmcia1 as 0x0149:c1ab, not configured. See driver-research.md.
 - USB CF reader: used for baseline preparation; spare-media preparation pending.

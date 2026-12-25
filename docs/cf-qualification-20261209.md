@@ -1,6 +1,6 @@
-# Jornada 620LX: 2 GB CF qualification
+# HP 620LX: 2 GB CF qualification
 
-2026-12-09. Physical HP Jornada 620LX, Windows CE 2.0 and NetBSD 10.2
+2026-12-09. Physical HP 620LX, Windows CE 2.0 and NetBSD 10.2
 (hpcsh GENERIC). InnoDisk iCF4000 2GB, 4,094,496 sectors of 512 bytes.
 
 The card was first formatted in CE. Mac inspection confirmed FAT16, start

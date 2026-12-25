@@ -1,17 +1,30 @@
 # HB Wayfarer
 
-Keeping the original Jornada alive.
+Keeping an original HP 620LX palmtop useful.
 
-Physical HP Jornada 620LX development: Windows CE, NetBSD/hpcsh, native applications, hardware research and cross-compilation.
+Wayfarer is James Temple's hardware-focused preservation and development project for the HP 620LX: Windows CE 2.0, NetBSD/hpcsh, CompactFlash storage, native applications and a SuperH cross-development toolchain. It is not a new BSD distribution or a replacement firmware.
 
-NetBSD 10.2/hpcsh boots on original hardware from a 2 GB CompactFlash card with a shared Windows CE FAT16 partition. File exchange from NetBSD to Windows CE has been tested. Networking and native application testing are ongoing.
+## What works
 
-[Hardware](docs/hardware.md) | [First boot](docs/first-boot.md) | [Networking](docs/networking.md) | [Qualification](docs/qualification.md) | [2 GB CF qualification](docs/cf-qualification-20261209.md) | [Development plan](docs/development-plan.md)
+- NetBSD 10.2/hpcsh boots to login on the physical 620LX from both the original 512 MB card and a separate 2 GB CompactFlash card.
+- Keyboard, display, FFS root/work filesystems and swap have been demonstrated.
+- The 2 GB card shares a FAT16 partition with Windows CE; a file written in NetBSD was opened in Pocket Word.
+- A native Windows CE MessageBox demonstration and a read-only file attribute diagnostic ran on the physical device.
+- The portable C Life demonstration passes host regression tests.
 
-Wayfarer works on the original machine, not a new BSD distribution. For emulation and ROM tooling, see [HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey). Previously named HB NetBSD/SuperH.
+Physical Ethernet, automatic mounting after reboot, reverse CE-to-NetBSD file exchange and native SuperH qualification of the Life demonstration remain open. See the dated evidence rather than treating host tests as device qualification.
 
-Honey Badger Universe LLC.
+## Getting started
 
-## Licensing
+Read the [user guide](docs/USER_GUIDE.md) before preparing a card. Existing working media should be preserved.
 
-Independently authored Wayfarer source, scripts and project documentation are MIT. See [NOTICE.md](NOTICE.md).
+- [Hardware inventory](docs/hardware.md) · [First boot](docs/first-boot.md) · [2 GB card qualification](docs/cf-qualification-20261209.md)
+- [Networking](docs/networking.md) · [Driver research](docs/driver-research.md) · [Qualification checklist](docs/qualification.md) · [Development plan](docs/development-plan.md)
+
+For emulator and ROM tooling, see [HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey). Wayfarer was previously called HB NetBSD/SuperH.
+
+## License
+
+Original project code, scripts and documentation are [MIT](LICENSE), subject to the scope and existing rights in [NOTICE.md](NOTICE.md). NetBSD, Windows CE and third-party materials retain their own terms. No firmware, proprietary binaries or disk images are supplied.
+
+Maintained by James Temple on his personal GitHub account; existing Honey Badger Universe LLC copyright notices are retained.

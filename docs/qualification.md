@@ -9,6 +9,10 @@
 See [December 9 CF qualification](cf-qualification-20261209.md) for
 physical 2 GB boot and shared-storage results.
 
+## Host regression
+
+2026-12-25: `make test` passed on the Apple silicon Mac in the restored personal repository. This verifies the portable Life code on the host only.
+
 ## Pending
 
 - [ ] Capture full dmesg and preserve the working baseline and CE backup.
