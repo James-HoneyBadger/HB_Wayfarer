@@ -25,6 +25,6 @@ For emulator and ROM tooling, see [HB Odyssey](https://github.com/James-HoneyBad
 
 ## License
 
-Original project code, scripts and documentation are [MIT](LICENSE), subject to the scope and existing rights in [NOTICE.md](NOTICE.md). NetBSD, Windows CE and third-party materials retain their own terms. No firmware, proprietary binaries or disk images are supplied.
+Original project code, scripts and documentation are [MIT](LICENSE), copyright (c) 2026 James Temple, subject to the scope and existing rights in [NOTICE.md](NOTICE.md). NetBSD, Windows CE and third-party materials retain their own terms. No firmware, proprietary binaries or disk images are supplied.
 
-Maintained by James Temple on his personal GitHub account; existing Honey Badger Universe LLC copyright notices are retained.
+Maintained by James Temple as a personal retrocomputing and preservation project.
