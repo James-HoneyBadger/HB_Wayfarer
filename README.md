@@ -1,5 +1,7 @@
 # HB Wayfarer
 
+[Project Wiki](https://github.com/James-HoneyBadger/HB_Wayfarer/wiki)
+
 Keeping an original HP 620LX palmtop useful.
 
 Wayfarer is James Temple's hardware-focused preservation and development project for the HP 620LX: Windows CE 2.0, NetBSD/hpcsh, CompactFlash storage, native applications and a SuperH cross-development toolchain. It is not a new BSD distribution or a replacement firmware.
