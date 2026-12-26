@@ -1,5 +1,9 @@
 # HB Wayfarer
 
+<!-- hbu-portfolio-badges -->
+[![Host Checks](https://github.com/James-HoneyBadger/HB_Wayfarer/actions/workflows/host-checks.yml/badge.svg?branch=main)](https://github.com/James-HoneyBadger/HB_Wayfarer/actions/workflows/host-checks.yml) [![License](https://img.shields.io/github/license/James-HoneyBadger/HB_Wayfarer)](https://github.com/James-HoneyBadger/HB_Wayfarer/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 [Project Wiki](https://github.com/James-HoneyBadger/HB_Wayfarer/wiki)
 
 Keeping an original HP 620LX palmtop useful.
